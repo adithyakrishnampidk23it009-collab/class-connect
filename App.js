@@ -18,6 +18,7 @@ export default function App() {
     <View style={{ padding: 20 }}>
       <Text style={{ fontSize: 20 }}>
         Welcome! You are logged in 🎉
+         Welcome! You are logged in 🎉
       </Text>
     </View>
   );
